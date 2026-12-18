@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XML_DIZ_INFO>
+  <!--Draft for publisher review. App version and reported MB size are confirmed; exact byte counts and full PAD schema compliance remain unverified. Confirm mobile store URL acceptance before formal submission.-->
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>XML editor</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description (PAD)</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Infrared5, Inc.</Company_Name>
+    <Company_WebSite_URL>https://www.red5.net/</Company_WebSite_URL>
+    <!--Publisher address and approved author/contact details may be required by strict PAD validation.-->
+    <Contact_Info>
+      <Author_First_Name />
+      <Author_Last_Name />
+      <Author_Email />
+      <Contact_First_Name />
+      <Contact_Last_Name />
+      <Contact_Email />
+    </Contact_Info>
+    <Support_Info>
+      <General_Email>info@red5.net</General_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <AppID />
+    <!--AppVisor ID not supplied; do not invent one.-->
+    <Program_Name>Red5 Live Streaming</Program_Name>
+    <Program_Version>1.0</Program_Version>
+    <!--July 8, 2026 is the launch date in the supplied brief; confirm it is also the version 1.0 release date.-->
+    <Program_Release_Month>07</Program_Release_Month>
+    <Program_Release_Day>08</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>iPhone</Program_OS_Support>
+    <Program_Target_Platform>iOS</Program_Target_Platform>
+    <Program_Language>English</Program_Language>
+    <Program_Category_Class>Communications::Other Comms Tools</Program_Category_Class>
+    <Program_Specific_Category>Live streaming</Program_Specific_Category>
+    <Program_System_Requirements>Red5 Cloud account and internet connection</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes />
+      <File_Size_K />
+      <File_Size_MB>18.1</File_Size_MB>
+      <!--18.1 MB is the reported rounded store size, not a verified exact byte count.-->
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+    </Expire_Info>
+    <Program_Change_Info />
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>live streaming, WebRTC, Red5 Cloud, mobile broadcasting, ultra-low latency, IRL streaming</Keywords>
+      <Char_Desc_45>Live video broadcasting with Red5 Cloud</Char_Desc_45>
+      <Char_Desc_80>Stream real-time video from your phone to viewers worldwide with WebRTC.</Char_Desc_80>
+      <Char_Desc_250>Publish live video and audio from your phone to Red5 Cloud using WebRTC. Choose a streaming quality and node group, then share a player link with your audience.</Char_Desc_250>
+      <Char_Desc_450>Red5 Live Streaming turns your mobile device into a real-time contribution encoder. Publish live audio and video to Red5 Cloud over WebRTC, select a quality preset based on your connection, and choose the node group that receives and serves your stream. Share the player URL with viewers for browser-based playback.</Char_Desc_450>
+      <Char_Desc_2000>Red5 Live Streaming is a mobile application for publishing live video and audio through Red5 Cloud using WebRTC. It supports mobile journalism, creator broadcasts, travel and outdoor streaming, live events, remote production, sports coverage and on-site monitoring. Sign in using a magic link sent to your email, create a stream, select a quality preset and choose the node group in your Red5 Cloud deployment. Share the stream player URL so viewers can watch in a browser. The app is free to download; Red5 Cloud service usage is subject to its applicable plan and terms.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://www.red5.net/products/red5-live-streaming-app/</Application_Info_URL>
+      <Application_Order_URL />
+      <Application_Screenshot_URL />
+      <Application_Icon_URL />
+      <Application_XML_File_URL>https://raw.githubusercontent.com/abhay-support/red5-live-streaming-pad/main/red5-live-streaming-ios-pad.xml</Application_XML_File_URL>
+      <!--Intended hosting URL assumes the main branch and repository root; verify publicly after upload. Insert approved screenshot/icon URLs if required.-->
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://apps.apple.com/us/app/red5-live-streaming/id6756134634</Primary_Download_URL>
+      <!--Official app store listing, not a direct installer. Confirm UpdateStar accepts this URL for mobile apps.-->
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions />
+    <EULA />
+  </Permissions>
+</XML_DIZ_INFO>
